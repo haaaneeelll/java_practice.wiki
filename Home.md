@@ -1,1 +1,2 @@
-Welcome to the java_practice wiki!
+2023.04.13 시작합니다.
+백엔드 개발자를 희망합니다.

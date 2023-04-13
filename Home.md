@@ -14,4 +14,5 @@
 프로그래밍에 대한 기본 개념을 이해하고, 프로그래밍 언어가 하는 일이 무엇인지 이해하면 실습을 진행하면서 큰 그림을 그리는데 도움이 된다. 
 
 [프로그래밍 개념 맛보기](https://www.slideshare.net/baejjae93/nhn-next-preschool) 
+
 [외계어 overview](https://www.slideshare.net/ibare/15-overview)
